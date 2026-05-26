@@ -1,0 +1,27 @@
+[project]
+name = "damodaran-auto-valuation"
+version = "0.1.0"
+description = "Automated Damodaran-style valuation app with API-fed market data and editable assumptions."
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "numpy>=1.26",
+    "openpyxl>=3.1",
+    "pandas>=2.2",
+    "plotly>=5.22",
+    "requests>=2.32",
+    "streamlit>=1.36",
+    "xlrd>=2.0",
+    "xlsxwriter>=3.2",
+    "yfinance>=0.2.60",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.2",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
